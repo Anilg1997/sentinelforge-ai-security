@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1b1f24; background: #f7f9fc; }
+.shell header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: #1f3864; color: #fff; }
+.brand { font-weight: 700; }
+nav { display: flex; gap: 1rem; align-items: center; }
+nav a { color: #fff; text-decoration: none; opacity: .9; }
+nav a.active { font-weight: 700; text-decoration: underline; }
+nav button { background: #fff; color: #1f3864; border: none; border-radius: 6px; padding: .35rem .7rem; cursor: pointer; }
+main { padding: 1rem; max-width: 1100px; margin: 0 auto; }
+a { color: #1f3864; }

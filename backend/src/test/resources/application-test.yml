@@ -1,0 +1,35 @@
+spring:
+  main:
+    lazy-initialization: true
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisRepositoriesAutoConfiguration
+  datasource:
+    url: ${DB_TEST_URL:jdbc:postgresql://localhost:5432/sentinelforge_test}
+    username: ${DB_USERNAME:sentinel}
+    password: ${DB_PASSWORD:sentinel-dev-pass}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+logging:
+  level:
+    root: WARN
+    com.sentinelforge: WARN
+    org.springframework: WARN
+
+sentinelforge:
+  security:
+    jwt-secret: ${SENTINEL_JWT_SECRET:test-only-jwt-secret-that-is-long-enough-for-hs256-signing}
+    bcrypt-strength: 4
+  bootstrap:
+    admin-username: admin
+    admin-password: SentinelTestAdmin!123
+  scope:
+    allow-external: false
+  ai:
+    enabled: false
+  ratelimit:
+    reads-per-minute: 2000
+    active-per-minute: 500

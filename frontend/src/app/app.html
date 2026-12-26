@@ -1,0 +1,13 @@
+<div class="shell" *ngIf="auth.isLoggedIn(); else loginLink">
+  <header>
+    <span class="brand">SentinelForge AI Security</span>
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/projects" routerLinkActive="active">Projects</a>
+      <a routerLink="/agents" routerLinkActive="active">Agents</a>
+      <button (click)="auth.logout()">Logout</button>
+    </nav>
+  </header>
+  <main><router-outlet></router-outlet></main>
+</div>
+<ng-template #loginLink><router-outlet></router-outlet></ng-template>

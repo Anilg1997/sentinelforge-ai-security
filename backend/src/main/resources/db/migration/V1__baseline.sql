@@ -1,0 +1,2 @@
+-- Baseline migration for SentinelForge AI Security.
+-- Domain tables are added by later milestones.

@@ -1,0 +1,58 @@
+# Core data services for local development.
+# All services bind to 127.0.0.1. No service is exposed publicly.
+# Secrets come from environment variables (see .env.example). No defaults for passwords.
+# Usage: cp .env.example .env && docker compose -f infra/docker-compose.yml up -d
+
+name: sentinelforge
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: sentinelforge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sentinelforge}
+      POSTGRES_USER: ${POSTGRES_USER:-sentinel}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/00-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: sentinelforge-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Ollama is optional and has no default profile. Start with: --profile ai
+  # It binds to localhost only and is used by the AI agents in later milestones.
+  ollama:
+    image: ollama/ollama:latest
+    container_name: sentinelforge-ollama
+    profiles: ["ai"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+
+volumes:
+  postgres-data:
+  redis-data:
+  ollama-data:

@@ -1,0 +1,271 @@
+title,description,category,cvss_score,has_evidence,source,label_category,label_priority
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,8.7,0,MANUAL,Injection,HIGH
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,6.2,1,JWT_ANALYSIS,Cross-Site Scripting,MEDIUM
+No approval for security scan,A scan can start without human approval.,Insecure Design,6.2,1,WEB_SCAN,Insecure Design,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,4.9,0,MANUAL,Vulnerable Component,MEDIUM
+CORS allows any origin with credentials,Access-Control-Allow-Origin reflects any origin.,Security Misconfiguration,3.3,0,WEB_SCAN,Security Misconfiguration,LOW
+Directory listing enabled,Web server lists files in a folder.,Security Misconfiguration,3.4,0,BURP,Security Misconfiguration,LOW
+Old Spring Boot version,The framework version has known issues.,Vulnerable Component,6.6,0,API_SCAN,Vulnerable Component,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,5.4,1,MANUAL,Authentication Failure,MEDIUM
+SQL injection in login form,User input is concatenated into a database query.,Injection,8.3,1,ZAP,Injection,HIGH
+Old Spring Boot version,The framework version has known issues.,Vulnerable Component,5.2,1,API_SCAN,Vulnerable Component,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,5.9,1,ZAP,Insecure Design,MEDIUM
+No approval for security scan,A scan can start without human approval.,Insecure Design,4.4,1,MANUAL,Insecure Design,LOW
+JWT has no expiration,The token remains valid forever.,Authentication Failure,6.0,0,API_SCAN,Authentication Failure,MEDIUM
+Directory listing enabled,Web server lists files in a folder.,Security Misconfiguration,4.5,0,BURP,Security Misconfiguration,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,6.8,1,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+Cookie set without Secure flag,The session cookie is sent over HTTP.,Cryptographic Failures,5.5,0,API_SCAN,Cryptographic Failures,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,5.2,0,BURP,Vulnerable Component,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,6.6,1,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+Default credentials on admin panel,The admin panel accepts default login values.,Security Misconfiguration,3.0,1,JWT_ANALYSIS,Security Misconfiguration,LOW
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,5.7,0,API_SCAN,Cryptographic Failures,MEDIUM
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,2.6,0,WEB_SCAN,Information Disclosure,LOW
+No approval for security scan,A scan can start without human approval.,Insecure Design,4.5,1,WEB_SCAN,Insecure Design,MEDIUM
+NoSQL injection in search,Query operators are accepted from request JSON.,Injection,6.7,0,MANUAL,Injection,MEDIUM
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,5.9,1,API_SCAN,Cross-Site Scripting,MEDIUM
+Mass assignment changes role,Extra JSON fields update protected attributes.,Broken Access Control,7.4,0,API_SCAN,Broken Access Control,MEDIUM
+Mass assignment changes role,Extra JSON fields update protected attributes.,Broken Access Control,6.7,1,ZAP,Broken Access Control,MEDIUM
+Old Spring Boot version,The framework version has known issues.,Vulnerable Component,6.8,1,ZAP,Vulnerable Component,MEDIUM
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,6.9,1,MANUAL,Cryptographic Failures,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,6.3,0,WEB_SCAN,Broken Access Control,MEDIUM
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,4.6,1,BURP,Security Misconfiguration,MEDIUM
+Verbose server error page,The server shows framework and version details.,Information Disclosure,4.1,1,ZAP,Information Disclosure,LOW
+API returns full user objects,The user API returns password hashes.,Information Disclosure,3.8,1,BURP,Information Disclosure,LOW
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,6.2,1,BURP,Cross-Site Scripting,MEDIUM
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,5.9,1,BURP,Security Misconfiguration,MEDIUM
+API returns full user objects,The user API returns password hashes.,Information Disclosure,4.1,1,API_SCAN,Information Disclosure,LOW
+Weak password policy,One character passwords are accepted.,Authentication Failure,5.2,1,BURP,Authentication Failure,MEDIUM
+Session fixation after login,The session id does not change after login.,Authentication Failure,7.3,0,WEB_SCAN,Authentication Failure,MEDIUM
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,7.8,1,WEB_SCAN,Cryptographic Failures,HIGH
+Horizontal privilege escalation,A user can read another user's records by changing an id.,Broken Access Control,6.3,1,API_SCAN,Broken Access Control,MEDIUM
+Client-side only validation,Checks run only in the browser.,Insecure Design,5.4,1,JWT_ANALYSIS,Insecure Design,MEDIUM
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,3.8,0,BURP,Information Disclosure,LOW
+Cookie set without Secure flag,The session cookie is sent over HTTP.,Cryptographic Failures,6.8,1,WEB_SCAN,Cryptographic Failures,MEDIUM
+Horizontal privilege escalation,A user can read another user's records by changing an id.,Broken Access Control,8.6,0,WEB_SCAN,Broken Access Control,HIGH
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,6.8,1,MANUAL,Cross-Site Scripting,MEDIUM
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,5.0,1,BURP,Insecure Design,MEDIUM
+Directory listing enabled,Web server lists files in a folder.,Security Misconfiguration,3.4,0,API_SCAN,Security Misconfiguration,LOW
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,8.2,0,MANUAL,Broken Access Control,HIGH
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,6.5,0,WEB_SCAN,Cryptographic Failures,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,6.6,1,API_SCAN,Vulnerable Component,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,6.2,0,WEB_SCAN,Insecure Design,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,6.2,0,BURP,Authentication Failure,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,6.9,1,MANUAL,Vulnerable Component,MEDIUM
+Account lockout bypass,Lockout is reset by a new session.,Authentication Failure,7.4,0,API_SCAN,Authentication Failure,MEDIUM
+LDAP injection in user lookup,Input is inserted into a filter expression.,Injection,6.9,1,JWT_ANALYSIS,Injection,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,8.4,0,API_SCAN,Injection,HIGH
+Weak password policy,One character passwords are accepted.,Authentication Failure,5.8,1,WEB_SCAN,Authentication Failure,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,8.1,1,JWT_ANALYSIS,Broken Access Control,HIGH
+NoSQL injection in search,Query operators are accepted from request JSON.,Injection,7.1,1,JWT_ANALYSIS,Injection,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,5.0,1,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+Session fixation after login,The session id does not change after login.,Authentication Failure,5.7,1,ZAP,Authentication Failure,MEDIUM
+Sensitive data sent over plain HTTP,The login form posts to an HTTP URL.,Cryptographic Failures,7.6,0,BURP,Cryptographic Failures,HIGH
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,6.4,1,API_SCAN,Cross-Site Scripting,MEDIUM
+Verbose server error page,The server shows framework and version details.,Information Disclosure,4.7,1,MANUAL,Information Disclosure,MEDIUM
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,6.1,1,JWT_ANALYSIS,Cryptographic Failures,MEDIUM
+Server technology disclosure in response headers,Server header reveals software name and version.,Security Misconfiguration,5.8,0,ZAP,Security Misconfiguration,MEDIUM
+Server technology disclosure in response headers,Server header reveals software name and version.,Security Misconfiguration,4.8,0,JWT_ANALYSIS,Security Misconfiguration,MEDIUM
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,4.0,1,WEB_SCAN,Security Misconfiguration,LOW
+Default credentials on admin panel,The admin panel accepts default login values.,Security Misconfiguration,4.8,0,API_SCAN,Security Misconfiguration,MEDIUM
+Missing output encoding in comment list,Comments are rendered as HTML.,Cross-Site Scripting,6.6,0,ZAP,Cross-Site Scripting,MEDIUM
+Weak password policy,One character passwords are accepted.,Authentication Failure,7.1,1,API_SCAN,Authentication Failure,MEDIUM
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,6.9,0,ZAP,Cryptographic Failures,MEDIUM
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,5.2,1,JWT_ANALYSIS,Cross-Site Scripting,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,9.0,0,API_SCAN,Injection,HIGH
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,7.5,1,API_SCAN,Broken Access Control,HIGH
+Stored XSS in profile name,The display name is stored without encoding.,Cross-Site Scripting,6.6,0,API_SCAN,Cross-Site Scripting,MEDIUM
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,7.9,0,API_SCAN,Cryptographic Failures,HIGH
+JWT has no expiration,The token remains valid forever.,Authentication Failure,6.5,1,JWT_ANALYSIS,Authentication Failure,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,6.8,0,API_SCAN,Broken Access Control,MEDIUM
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,7.3,0,API_SCAN,Cryptographic Failures,MEDIUM
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,7.1,1,BURP,Cross-Site Scripting,MEDIUM
+No rate limit on login,Many login attempts are accepted per minute.,Authentication Failure,7.7,0,ZAP,Authentication Failure,HIGH
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,5.8,0,ZAP,Cryptographic Failures,MEDIUM
+Horizontal privilege escalation,A user can read another user's records by changing an id.,Broken Access Control,7.3,1,ZAP,Broken Access Control,MEDIUM
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,5.2,1,MANUAL,Cross-Site Scripting,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,6.1,1,ZAP,Vulnerable Component,MEDIUM
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,8.8,0,BURP,Broken Access Control,HIGH
+No approval for security scan,A scan can start without human approval.,Insecure Design,6.2,0,WEB_SCAN,Insecure Design,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,5.7,1,WEB_SCAN,Insecure Design,MEDIUM
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,5.0,0,WEB_SCAN,Information Disclosure,MEDIUM
+JWT uses alg=none,The token header declares no signature algorithm.,Cryptographic Failures,5.4,1,WEB_SCAN,Cryptographic Failures,MEDIUM
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,4.0,1,API_SCAN,Insecure Design,LOW
+SQL injection in login form,User input is concatenated into a database query.,Injection,7.6,1,WEB_SCAN,Injection,HIGH
+Missing X-Frame-Options header,Clickjacking protection is missing.,Security Misconfiguration,4.6,0,MANUAL,Security Misconfiguration,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,6.8,1,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,7.1,1,API_SCAN,Cross-Site Scripting,MEDIUM
+Sensitive data sent over plain HTTP,The login form posts to an HTTP URL.,Cryptographic Failures,7.1,1,BURP,Cryptographic Failures,MEDIUM
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,3.7,0,MANUAL,Insecure Design,LOW
+Forced browsing to private report,A hidden page is reachable without authorization.,Broken Access Control,7.5,1,API_SCAN,Broken Access Control,HIGH
+Missing output encoding in comment list,Comments are rendered as HTML.,Cross-Site Scripting,6.8,1,API_SCAN,Cross-Site Scripting,MEDIUM
+No rate limit on login,Many login attempts are accepted per minute.,Authentication Failure,5.3,1,API_SCAN,Authentication Failure,MEDIUM
+Server technology disclosure in response headers,Server header reveals software name and version.,Security Misconfiguration,5.6,0,WEB_SCAN,Security Misconfiguration,MEDIUM
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,5.4,0,JWT_ANALYSIS,Insecure Design,MEDIUM
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,3.3,1,JWT_ANALYSIS,Information Disclosure,LOW
+Client-side only validation,Checks run only in the browser.,Insecure Design,3.8,1,WEB_SCAN,Insecure Design,LOW
+No approval for security scan,A scan can start without human approval.,Insecure Design,5.4,1,JWT_ANALYSIS,Insecure Design,MEDIUM
+Directory listing enabled,Web server lists files in a folder.,Security Misconfiguration,4.9,1,ZAP,Security Misconfiguration,MEDIUM
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,5.7,0,BURP,Security Misconfiguration,MEDIUM
+Default credentials on admin panel,The admin panel accepts default login values.,Security Misconfiguration,3.0,0,WEB_SCAN,Security Misconfiguration,LOW
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,4.8,1,API_SCAN,Insecure Design,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,5.0,1,API_SCAN,Authentication Failure,MEDIUM
+Verbose server error page,The server shows framework and version details.,Information Disclosure,2.2,1,API_SCAN,Information Disclosure,LOW
+Template injection in profile page,Input is rendered by a template engine.,Injection,7.2,1,ZAP,Injection,MEDIUM
+Account lockout bypass,Lockout is reset by a new session.,Authentication Failure,6.3,1,API_SCAN,Authentication Failure,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,8.8,0,JWT_ANALYSIS,Broken Access Control,HIGH
+SQL injection in login form,User input is concatenated into a database query.,Injection,9.4,1,MANUAL,Injection,HIGH
+Weak password policy,One character passwords are accepted.,Authentication Failure,6.5,1,API_SCAN,Authentication Failure,MEDIUM
+No approval for security scan,A scan can start without human approval.,Insecure Design,4.9,0,WEB_SCAN,Insecure Design,MEDIUM
+Session fixation after login,The session id does not change after login.,Authentication Failure,7.3,1,JWT_ANALYSIS,Authentication Failure,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,5.4,1,WEB_SCAN,Vulnerable Component,MEDIUM
+API returns full user objects,The user API returns password hashes.,Information Disclosure,4.9,0,WEB_SCAN,Information Disclosure,MEDIUM
+Verbose server error page,The server shows framework and version details.,Information Disclosure,4.8,1,API_SCAN,Information Disclosure,MEDIUM
+Account lockout bypass,Lockout is reset by a new session.,Authentication Failure,5.1,1,MANUAL,Authentication Failure,MEDIUM
+Missing X-Frame-Options header,Clickjacking protection is missing.,Security Misconfiguration,5.2,1,API_SCAN,Security Misconfiguration,MEDIUM
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,3.1,1,JWT_ANALYSIS,Information Disclosure,LOW
+Forced browsing to private report,A hidden page is reachable without authorization.,Broken Access Control,7.2,0,ZAP,Broken Access Control,MEDIUM
+Cookie set without Secure flag,The session cookie is sent over HTTP.,Cryptographic Failures,6.6,0,JWT_ANALYSIS,Cryptographic Failures,MEDIUM
+Directory listing enabled,Web server lists files in a folder.,Security Misconfiguration,5.1,0,MANUAL,Security Misconfiguration,MEDIUM
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,5.0,1,API_SCAN,Information Disclosure,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,5.7,1,BURP,Insecure Design,MEDIUM
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,6.5,0,JWT_ANALYSIS,Cryptographic Failures,MEDIUM
+Old Spring Boot version,The framework version has known issues.,Vulnerable Component,5.0,0,API_SCAN,Vulnerable Component,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,5.7,1,API_SCAN,Vulnerable Component,MEDIUM
+Client-side only validation,Checks run only in the browser.,Insecure Design,4.0,1,ZAP,Insecure Design,LOW
+Account lockout bypass,Lockout is reset by a new session.,Authentication Failure,6.8,0,API_SCAN,Authentication Failure,MEDIUM
+Cookie set without Secure flag,The session cookie is sent over HTTP.,Cryptographic Failures,5.9,1,MANUAL,Cryptographic Failures,MEDIUM
+Template injection in profile page,Input is rendered by a template engine.,Injection,6.7,1,API_SCAN,Injection,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,5.8,1,JWT_ANALYSIS,Authentication Failure,MEDIUM
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,2.9,1,API_SCAN,Information Disclosure,LOW
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,6.8,1,MANUAL,Cryptographic Failures,MEDIUM
+No rate limit on login,Many login attempts are accepted per minute.,Authentication Failure,5.7,1,ZAP,Authentication Failure,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,6.5,0,API_SCAN,Insecure Design,MEDIUM
+Old Spring Boot version,The framework version has known issues.,Vulnerable Component,6.2,0,MANUAL,Vulnerable Component,MEDIUM
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,5.3,1,JWT_ANALYSIS,Insecure Design,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,4.6,1,API_SCAN,Vulnerable Component,MEDIUM
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,3.7,1,API_SCAN,Information Disclosure,LOW
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,8.8,0,BURP,Injection,HIGH
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,4.8,0,BURP,Security Misconfiguration,MEDIUM
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,4.3,1,MANUAL,Information Disclosure,LOW
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,8.6,0,API_SCAN,Injection,HIGH
+Server technology disclosure in response headers,Server header reveals software name and version.,Security Misconfiguration,3.8,1,WEB_SCAN,Security Misconfiguration,LOW
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,2.8,0,MANUAL,Information Disclosure,LOW
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,4.1,0,JWT_ANALYSIS,Information Disclosure,LOW
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,4.3,1,API_SCAN,Information Disclosure,LOW
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,7.2,0,MANUAL,Injection,MEDIUM
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,7.1,0,ZAP,Cross-Site Scripting,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,5.4,1,WEB_SCAN,Insecure Design,MEDIUM
+Template injection in profile page,Input is rendered by a template engine.,Injection,7.3,1,ZAP,Injection,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,6.7,1,MANUAL,Broken Access Control,MEDIUM
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,5.2,1,MANUAL,Security Misconfiguration,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,6.3,1,MANUAL,Vulnerable Component,MEDIUM
+Horizontal privilege escalation,A user can read another user's records by changing an id.,Broken Access Control,8.5,1,BURP,Broken Access Control,HIGH
+API returns full user objects,The user API returns password hashes.,Information Disclosure,4.6,0,WEB_SCAN,Information Disclosure,MEDIUM
+Verbose server error page,The server shows framework and version details.,Information Disclosure,3.5,1,JWT_ANALYSIS,Information Disclosure,LOW
+SQL injection in login form,User input is concatenated into a database query.,Injection,6.6,1,BURP,Injection,MEDIUM
+API returns full user objects,The user API returns password hashes.,Information Disclosure,2.4,1,JWT_ANALYSIS,Information Disclosure,LOW
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,6.2,0,ZAP,Broken Access Control,MEDIUM
+Directory listing enabled,Web server lists files in a folder.,Security Misconfiguration,3.8,0,ZAP,Security Misconfiguration,LOW
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,6.5,1,API_SCAN,Broken Access Control,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,5.1,0,BURP,Insecure Design,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,6.0,1,API_SCAN,Vulnerable Component,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,6.6,1,BURP,Broken Access Control,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,6.6,0,MANUAL,Authentication Failure,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,7.0,1,JWT_ANALYSIS,Injection,MEDIUM
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,6.2,0,ZAP,Broken Access Control,MEDIUM
+Weak password policy,One character passwords are accepted.,Authentication Failure,7.5,0,MANUAL,Authentication Failure,HIGH
+Mass assignment changes role,Extra JSON fields update protected attributes.,Broken Access Control,8.3,1,ZAP,Broken Access Control,HIGH
+CORS allows any origin with credentials,Access-Control-Allow-Origin reflects any origin.,Security Misconfiguration,5.2,1,WEB_SCAN,Security Misconfiguration,MEDIUM
+Missing Content-Security-Policy header,The response has no CSP header.,Security Misconfiguration,4.9,0,ZAP,Security Misconfiguration,MEDIUM
+Template injection in profile page,Input is rendered by a template engine.,Injection,7.1,1,JWT_ANALYSIS,Injection,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,7.8,1,ZAP,Injection,HIGH
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,6.8,0,BURP,Cross-Site Scripting,MEDIUM
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,7.0,1,WEB_SCAN,Cross-Site Scripting,MEDIUM
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,6.6,1,JWT_ANALYSIS,Cross-Site Scripting,MEDIUM
+Forced browsing to private report,A hidden page is reachable without authorization.,Broken Access Control,6.6,1,ZAP,Broken Access Control,MEDIUM
+Missing output encoding in comment list,Comments are rendered as HTML.,Cross-Site Scripting,6.3,1,ZAP,Cross-Site Scripting,MEDIUM
+Template injection in profile page,Input is rendered by a template engine.,Injection,8.1,0,API_SCAN,Injection,HIGH
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,6.8,0,BURP,Vulnerable Component,MEDIUM
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,8.9,0,WEB_SCAN,Broken Access Control,HIGH
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,7.6,0,MANUAL,Broken Access Control,HIGH
+CORS allows any origin with credentials,Access-Control-Allow-Origin reflects any origin.,Security Misconfiguration,4.8,1,WEB_SCAN,Security Misconfiguration,MEDIUM
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,5.8,1,WEB_SCAN,Cryptographic Failures,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,7.6,1,WEB_SCAN,Injection,HIGH
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,7.7,0,ZAP,Cryptographic Failures,HIGH
+No approval for security scan,A scan can start without human approval.,Insecure Design,5.8,0,ZAP,Insecure Design,MEDIUM
+No rate limit on login,Many login attempts are accepted per minute.,Authentication Failure,7.6,0,API_SCAN,Authentication Failure,HIGH
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,5.8,1,JWT_ANALYSIS,Insecure Design,MEDIUM
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,6.9,1,BURP,Cross-Site Scripting,MEDIUM
+Client-side only validation,Checks run only in the browser.,Insecure Design,6.4,0,API_SCAN,Insecure Design,MEDIUM
+Password stored with MD5,Users table stores unsalted MD5 hashes.,Cryptographic Failures,5.6,1,ZAP,Cryptographic Failures,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,6.6,1,API_SCAN,Vulnerable Component,MEDIUM
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,4.7,0,ZAP,Information Disclosure,MEDIUM
+Sensitive data sent over plain HTTP,The login form posts to an HTTP URL.,Cryptographic Failures,7.0,1,JWT_ANALYSIS,Cryptographic Failures,MEDIUM
+API operation declared without authentication,The OpenAPI spec marks an operation as public.,Insecure Design,6.5,1,JWT_ANALYSIS,Insecure Design,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,4.3,0,ZAP,Vulnerable Component,LOW
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,6.6,1,MANUAL,Cross-Site Scripting,MEDIUM
+LDAP injection in user lookup,Input is inserted into a filter expression.,Injection,6.8,0,MANUAL,Injection,MEDIUM
+Missing X-Frame-Options header,Clickjacking protection is missing.,Security Misconfiguration,5.0,1,WEB_SCAN,Security Misconfiguration,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,5.5,1,MANUAL,Vulnerable Component,MEDIUM
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,6.2,0,MANUAL,Cross-Site Scripting,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,5.7,0,JWT_ANALYSIS,Authentication Failure,MEDIUM
+Template injection in profile page,Input is rendered by a template engine.,Injection,8.0,0,ZAP,Injection,HIGH
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,5.5,1,ZAP,Cross-Site Scripting,MEDIUM
+Sensitive data sent over plain HTTP,The login form posts to an HTTP URL.,Cryptographic Failures,6.8,1,API_SCAN,Cryptographic Failures,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,6.4,1,MANUAL,Broken Access Control,MEDIUM
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,4.6,1,API_SCAN,Information Disclosure,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,4.4,0,MANUAL,Vulnerable Component,LOW
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,5.9,0,ZAP,Cross-Site Scripting,MEDIUM
+JWT uses alg=none,The token header declares no signature algorithm.,Cryptographic Failures,5.6,1,API_SCAN,Cryptographic Failures,MEDIUM
+JWT has no expiration,The token remains valid forever.,Authentication Failure,6.2,0,JWT_ANALYSIS,Authentication Failure,MEDIUM
+Missing output encoding in comment list,Comments are rendered as HTML.,Cross-Site Scripting,5.5,0,WEB_SCAN,Cross-Site Scripting,MEDIUM
+Client-side only validation,Checks run only in the browser.,Insecure Design,4.3,1,JWT_ANALYSIS,Insecure Design,LOW
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,6.9,1,MANUAL,Cross-Site Scripting,MEDIUM
+JWT uses alg=none,The token header declares no signature algorithm.,Cryptographic Failures,7.2,0,BURP,Cryptographic Failures,MEDIUM
+JWT uses alg=none,The token header declares no signature algorithm.,Cryptographic Failures,7.0,1,API_SCAN,Cryptographic Failures,MEDIUM
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,7.4,1,WEB_SCAN,Cryptographic Failures,MEDIUM
+Missing role check on admin route,The endpoint does not verify the caller role.,Broken Access Control,7.1,1,MANUAL,Broken Access Control,MEDIUM
+Session fixation after login,The session id does not change after login.,Authentication Failure,6.6,1,BURP,Authentication Failure,MEDIUM
+Server technology disclosure in response headers,Server header reveals software name and version.,Security Misconfiguration,5.8,0,WEB_SCAN,Security Misconfiguration,MEDIUM
+Template injection in profile page,Input is rendered by a template engine.,Injection,7.7,1,BURP,Injection,HIGH
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,7.0,0,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+Account lockout bypass,Lockout is reset by a new session.,Authentication Failure,6.4,1,ZAP,Authentication Failure,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,5.6,1,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+NoSQL injection in search,Query operators are accepted from request JSON.,Injection,8.9,0,MANUAL,Injection,HIGH
+NoSQL injection in search,Query operators are accepted from request JSON.,Injection,9.0,0,WEB_SCAN,Injection,HIGH
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,7.8,1,ZAP,Broken Access Control,HIGH
+SQL injection in login form,User input is concatenated into a database query.,Injection,8.5,1,WEB_SCAN,Injection,HIGH
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,6.7,0,ZAP,Cryptographic Failures,MEDIUM
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,5.9,0,MANUAL,Cross-Site Scripting,MEDIUM
+Server technology disclosure in response headers,Server header reveals software name and version.,Security Misconfiguration,3.5,0,JWT_ANALYSIS,Security Misconfiguration,LOW
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,5.3,1,BURP,Cross-Site Scripting,MEDIUM
+Recallable security decision without audit,Critical actions are not logged.,Insecure Design,5.4,0,JWT_ANALYSIS,Insecure Design,MEDIUM
+Weak TLS protocol enabled,TLS 1.0 is accepted by the server.,Cryptographic Failures,7.0,1,JWT_ANALYSIS,Cryptographic Failures,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,5.9,1,ZAP,Vulnerable Component,MEDIUM
+DOM XSS via location.hash,Client script writes location.hash into the page.,Cross-Site Scripting,4.7,0,ZAP,Cross-Site Scripting,MEDIUM
+SQL injection in login form,User input is concatenated into a database query.,Injection,8.3,1,JWT_ANALYSIS,Injection,HIGH
+Missing output encoding in comment list,Comments are rendered as HTML.,Cross-Site Scripting,7.4,1,MANUAL,Cross-Site Scripting,MEDIUM
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,8.0,1,ZAP,Broken Access Control,HIGH
+Reflected XSS in search,The q parameter is reflected without encoding.,Cross-Site Scripting,6.8,1,WEB_SCAN,Cross-Site Scripting,MEDIUM
+Outdated jQuery version,The page loads jQuery 1.12.,Vulnerable Component,5.0,1,API_SCAN,Vulnerable Component,MEDIUM
+Missing X-Frame-Options header,Clickjacking protection is missing.,Security Misconfiguration,5.1,0,MANUAL,Security Misconfiguration,MEDIUM
+No rate limit on login,Many login attempts are accepted per minute.,Authentication Failure,6.2,0,API_SCAN,Authentication Failure,MEDIUM
+Client-side only validation,Checks run only in the browser.,Insecure Design,6.0,1,API_SCAN,Insecure Design,MEDIUM
+Known CVE in log4j library,The classpath includes log4j 2.14.,Vulnerable Component,5.4,1,BURP,Vulnerable Component,MEDIUM
+XSS in error message,The error text includes raw input.,Cross-Site Scripting,5.7,0,ZAP,Cross-Site Scripting,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,8.6,1,BURP,Injection,HIGH
+Client-side only validation,Checks run only in the browser.,Insecure Design,5.4,0,JWT_ANALYSIS,Insecure Design,MEDIUM
+JWT uses alg=none,The token header declares no signature algorithm.,Cryptographic Failures,6.0,0,BURP,Cryptographic Failures,MEDIUM
+Forced browsing to private report,A hidden page is reachable without authorization.,Broken Access Control,8.4,0,ZAP,Broken Access Control,HIGH
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,2.5,0,WEB_SCAN,Information Disclosure,LOW
+Debug endpoint exposes environment variables,The debug route returns configuration values.,Information Disclosure,2.8,1,BURP,Information Disclosure,LOW
+Weak password policy,One character passwords are accepted.,Authentication Failure,5.8,1,MANUAL,Authentication Failure,MEDIUM
+API returns full user objects,The user API returns password hashes.,Information Disclosure,4.8,1,ZAP,Information Disclosure,MEDIUM
+Vulnerable npm dependency,A dependency has a published advisory.,Vulnerable Component,6.8,0,JWT_ANALYSIS,Vulnerable Component,MEDIUM
+Missing X-Frame-Options header,Clickjacking protection is missing.,Security Misconfiguration,5.9,1,MANUAL,Security Misconfiguration,MEDIUM
+No rate limit on login,Many login attempts are accepted per minute.,Authentication Failure,5.4,1,JWT_ANALYSIS,Authentication Failure,MEDIUM
+Command injection in ping tool,The parameter is passed to a shell command.,Injection,9.4,1,ZAP,Injection,HIGH
+Stack trace leaked in error response,The error response includes a Java stack trace.,Information Disclosure,2.5,1,JWT_ANALYSIS,Information Disclosure,LOW
+IDOR on invoice endpoint,The object id is taken from the request without an ownership check.,Broken Access Control,6.7,0,WEB_SCAN,Broken Access Control,MEDIUM
+Verbose server error page,The server shows framework and version details.,Information Disclosure,3.3,1,ZAP,Information Disclosure,LOW
+API returns full user objects,The user API returns password hashes.,Information Disclosure,3.3,1,WEB_SCAN,Information Disclosure,LOW
